@@ -1,0 +1,1 @@
+export{t as wordSpans}from"./words-BFfg9bv8.js";
