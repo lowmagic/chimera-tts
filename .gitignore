@@ -12,3 +12,5 @@ training/.venv/
 __pycache__/
 .pytest_cache/
 /out/
+
+/.state/
